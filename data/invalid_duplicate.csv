@@ -1,0 +1,3 @@
+transaction_id,transaction_date,amount,currency
+TX004,2026-01-02,50.00,INR
+TX004,2026-01-02,75.00,INR
